@@ -1,0 +1,98 @@
+@media  only screen and (max-width: 992px){
+    .main-sec-col-text{
+        text-align: center;
+        margin-bottom: 30px;
+
+    }
+    .lrning-sec-col-txt{
+        padding: 0px !important;
+    }
+    .lrning-sec-expbtn a{
+        padding: 10px 100px;
+    }
+    .lrning-sec-bookacallbtn a{
+        padding: 10px 115px;
+    }
+    .companyLogos-img4,
+    .companyLogos-img5,
+    .companyLogos-img6{
+        display: none;
+    }
+    .main-sec-5-row-2 {
+        text-align: center;
+        padding: 10px 10px;
+        justify-content: space-between;
+    }
+    .fitnes-col-text{
+        margin-top: 5px !important;
+    }
+    .future-row{
+        text-align: center;
+    }
+    .future-top-bordr {
+        display: flex;
+        justify-content: center;
+    }
+    .future-row {
+        padding: 0px 0px;
+    }
+    .main-sec-6 {
+        margin: 20px 5px;
+    }
+    .vision-main .row, 
+    .mission-main .row {
+        padding: 20px 20px;
+    }
+    .vision-main,
+     .mission-main {
+        margin: 15px 0px;
+    }
+    .vision-main-row, .mission-main-row {
+        margin: 0px 0px !important;
+    }
+}
+
+@media  only screen and (max-width: 768px){
+  
+    .lrning-sec-col-txt{
+        text-align: center;
+    }
+    .lrning-sec-col-video{
+        margin-top: 50px !important;
+    }
+    .footer-icons {
+        display: flex;
+        justify-content: center;
+    }
+    .footer-icons ul {
+        margin-left: -15px;
+    }
+    .footer-icons ul li {
+        margin: 0px 0px;
+    }
+    .footr-copyright p {
+        text-align: center;
+        margin-bottom: -10px;
+    }
+    .main-sec-7 {
+        padding: 10px 15px;
+    }
+    
+}
+
+@media  only screen and (max-width: 576px){
+    .commn-outcoms-colimg{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .commn-outcoms-coltxts{
+        text-align: start;
+    }
+    .coreValues-sec-row2 {
+        padding: 10px 15px;
+    }
+    .coreValues-txt{
+        text-align: start;
+    }
+}
